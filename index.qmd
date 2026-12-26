@@ -1,0 +1,68 @@
+---
+toc: false
+page-layout: full
+---
+
+<div class="about-wrap">
+
+<div class="about-col-left">
+
+```{=html}
+<div class="portrait">
+<img class="about-img" src="images/maya_portrait_web.jpg" alt="Maya Zomer">
+<div class="pcard">
+<p class="pcard-role">Postdoctoral researcher</p>
+<p class="pcard-uni">UC Berkeley</p>
+<p><a href="https://dse.berkeley.edu/">Schmidt Center for Data Science &amp; Environment</a></p>
+<p><a href="https://ourenvironment.berkeley.edu/">Environmental Science, Policy, and Management</a></p>
+<div class="pcard-links">
+<a href="mailto:mzomer@icloud.com"><i class="fa-regular fa-envelope"></i>Email</a>
+<a href="https://orcid.org/0000-0002-3831-7113"><i class="ai ai-orcid"></i>ORCID</a>
+<a href="https://github.com/mzomer"><i class="fa-brands fa-github"></i>GitHub</a>
+<a href="https://scholar.google.com/citations?user=Sn4f1FoAAAAJ&hl=en"><i class="fa-solid fa-graduation-cap"></i>Scholar</a>
+</div>
+</div>
+</div>
+```
+
+</div>
+
+<div class="about-col-right">
+
+<p class="home-name top-name">Maya A. Zomer</p>
+<p class="home-title top-title">Global change scientist</p>
+
+<p class="bio-lead">My research lies at the intersection of ecology and evolution, climate impact science, and decision science.</p>
+
+<p class="about-secondary">I study <strong>plant adaptive capacity</strong> under climate change and the role of <strong>wildfire in the evolution of biodiversity</strong>. I build <strong>stochastic demographic models</strong> to explore how climate variability, extremes, and disturbance shape long-term ecological dynamics. I collaborate with the US National Park Service on scenario planning for <strong>climate adaptation</strong> under deep uncertainty.</p>
+
+<p class="about-secondary">I also develop <strong>methods for data-limited systems</strong> and practise open science and co-design, with the aim of making science more inclusive and equitable. I have a background in international relations and development, and have lived in the US, Kenya, Sri Lanka, the UK, and Spain, all of which have shaped my perspective.</p>
+
+```{=html}
+<p class="explore-link"><a href="research.html">Explore my research <span aria-hidden="true">→</span></a></p>
+```
+
+```{=html}
+<section class="hx hx-split hx-edu">
+<h2 class="hx-h">Education</h2>
+<div class="edu-contact">
+<div class="edu-list">
+<p class="edu-main"><span class="edu-d">PhD (Cum Laude)</span> Biodiversity and Evolutionary Biology<span class="edu-u">University of Valencia</span></p>
+<div class="edu-sub">
+<p><span class="edu-d">MPhil</span> Biological Sciences<span class="edu-u">University of Plymouth</span></p>
+<p><span class="edu-d">GradDip</span> Ecology<span class="edu-u">University of East Anglia</span></p>
+<p><span class="edu-d">BA (Hons)</span> International Development<span class="edu-u">University of Sussex</span></p>
+</div>
+</div>
+
+</div>
+</section>
+```
+
+</div>
+
+</div>
+
+<div class="home-sections">
+
+</div>

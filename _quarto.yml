@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Maya Zomer"
+  search: false
+  open-graph: true
+  description: "Maya Zomer, global change scientist working at the intersection of ecology and evolution, climate impact science, and decision science."
+  navbar:
+    background: "#FFFFFF"
+    foreground: dark
+    border: false
+    pinned: true
+    left:
+      - href: index.qmd
+        text: About me
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: gallery.qmd
+        text: Gallery
+  page-footer:
+    background: light
+    border: true
+    center: "© 2026 Maya Zomer"
+
+description: "Maya Zomer, global change scientist working at the intersection of ecology and evolution, climate impact science, and decision science."
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true
+    include-in-header: head.html

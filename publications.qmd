@@ -1,0 +1,62 @@
+---
+toc: false
+page-layout: full
+---
+
+```{=html}
+<div class="pub-wrap">
+
+<p class="rs-page-h page-h" role="heading" aria-level="1">Publications</p>
+
+<p class="pub-intro-line">See also my <a href="https://scholar.google.com/citations?user=Sn4f1FoAAAAJ&hl=en">Google Scholar</a> profile.</p>
+
+<section class="pb-sec">
+<h2 class="pb-h">Published articles</h2>
+<div class="pb"><span class="pb-y">2026</span><div class="pb-b">
+<p class="pb-t">Josh: Efficient, portable, and scalable cross-disciplinary vegetation modeling via domain-specific language</p>
+<p class="pb-a">Pottinger, A.S.*, Gondek, N.*, Layritz, L.S., <strong>Zomer, M.A.</strong>, Graver, N., Anderson-You, A., &amp; Weltman-Fahs, M. <em>US-RSE'26 Conference Proceedings</em>, San Jose, CA. <span class="pb-note">*Shared first authorship</span></p>
+<p class="pb-l"><a href="https://doi.org/10.5281/zenodo.22698075">DOI</a><a href="papers/Pottinger_et_al_2026_Josh_USRSE.pdf" target="_blank">PDF</a><a href="https://doi.org/10.5281/zenodo.22233804">Code</a><a href="https://www.joshsim.org/">Website</a></p>
+</div></div>
+<div class="pb"><span class="pb-y">2026</span><div class="pb-b">
+<p class="pb-t">Drought response of fire-adapted Mediterranean shrubs under elevated CO₂</p>
+<p class="pb-a"><strong>Zomer, M.A.</strong>, Moreira, B., Martínez-Vilalta, J., &amp; Pausas, J.G. <em>Tree Physiology</em>, 46(4): tpag006.</p>
+<p class="pb-l"><a href="https://doi.org/10.1093/treephys/tpag006">DOI</a><a href="papers/Zomer_et_al_2026_CO2_drought_Mediterranean_shrubs.pdf" target="_blank">PDF</a><a href="papers/Zomer_et_al_2026_CO2_drought_Supplementary.pdf" target="_blank">Supplementary</a><a href="https://figshare.com/articles/dataset/Zomer_et_al_CO2/26166589">Data</a><a href="https://github.com/mzomer/CO2-medshrub-analysis">Code</a></p>
+</div></div>
+<div class="pb"><span class="pb-y">2025</span><div class="pb-b">
+<p class="pb-t">Pre-disturbance plant condition drives intraspecific resprouting variability in Mediterranean shrubs</p>
+<p class="pb-a"><strong>Zomer, M.A.</strong>, Moreira, B., &amp; Pausas, J.G. <em>Journal of Experimental Botany</em>, 76(18): 5559–5572.</p>
+<p class="pb-l"><a href="https://academic.oup.com/jxb/article/76/18/5559/8158453?guestAccessKey=89f868d5-7687-49c0-aaa5-ec635b5a34fb&utm_source=authortollfreelink&utm_campaign=jxb&utm_medium=email">DOI</a><a href="papers/Zomer_et_al_2025_resprouting_variability_Mediterranean_shrubs.pdf" target="_blank">PDF</a><a href="papers/Zomer_et_al_2025_resprouting_variability_Supplementary.pdf" target="_blank">Supplementary</a><a href="https://figshare.com/articles/dataset/Data_from_Zomer_et_al_Pre-disturbance_plant_condition_drives_intraspecific_resprouting_variability_in_Mediterranean_shrubs/29037134">Data</a><a href="https://github.com/mzomer/resprout-medshrub-analysis">Code</a></p>
+</div></div>
+<div class="pb"><span class="pb-y">2022</span><div class="pb-b">
+<p class="pb-t">Fire and summer temperatures interact to shape seed dormancy thresholds</p>
+<p class="pb-a"><strong>Zomer, M.</strong>, Moreira, B., &amp; Pausas, J.G. <em>Annals of Botany</em>, 129(7): 809–816.</p>
+<p class="pb-l"><a href="https://doi.org/10.1093/aob/mcac047">DOI</a><a href="papers/Zomer_et_al_2022_seed_dormancy_thresholds.pdf" target="_blank">PDF</a><a href="papers/Zomer_et_al_2022_seed_dormancy_Supplementary.pdf" target="_blank">Supplementary</a><a href="https://figshare.com/articles/dataset/Data_from_Fire_and_summer_temperatures_interact_to_shape_seed_dormancy_thresholds/19406792">Data</a></p>
+</div></div>
+<div class="pb"><span class="pb-y">2021</span><div class="pb-b">
+<p class="pb-t">Post-fire changes in plant growth form composition and diversity in Andean páramo grassland</p>
+<p class="pb-a"><strong>Zomer, M.A.</strong>, &amp; Ramsay, P.M. <em>Applied Vegetation Science</em>, 24: e12554.</p>
+<p class="pb-l"><a href="https://doi.org/10.1111/avsc.12554">DOI</a><a href="papers/Zomer_Ramsay_2021_postfire_paramo_grassland.pdf" target="_blank">PDF</a><a href="papers/Zomer_Ramsay_2021_postfire_paramo_Supplementary.pdf" target="_blank">Supplementary</a><a href="https://figshare.com/articles/dataset/Data_from_Zomer_and_Ramsay_Post-fire_changes_in_plant_growth_form_composition_and_diversity_in_Andean_p_ramo_grassland/34341459">Data</a><a href="https://github.com/mzomer/paramo-postfire-data">Code</a></p>
+</div></div>
+<div class="pb"><span class="pb-y">2018</span><div class="pb-b">
+<p class="pb-t"><em>Espeletia</em> giant rosette plants are reliable biological indicators of time since fire in Andean grasslands</p>
+<p class="pb-a"><strong>Zomer, M.A.</strong>, &amp; Ramsay, P.M. <em>Plant Ecology</em>, 219: 79–88.</p>
+<p class="pb-l"><a href="https://doi.org/10.1007/s11258-017-0779-x">DOI</a><a href="papers/Zomer_Ramsay_2018_Espeletia_time_since_fire.pdf" target="_blank">PDF</a><a href="papers/Zomer_Ramsay_2018_Espeletia_Supplementary.pdf" target="_blank">Supplementary</a></p>
+</div></div>
+</section>
+
+<section class="pb-sec">
+<h2 class="pb-h">Theses</h2>
+<div class="pb"><span class="pb-y">2024</span><div class="pb-b">
+<p class="pb-t">Fire-adapted plants in changing climate</p>
+<p class="pb-a"><strong>Zomer, M.A.</strong> PhD thesis, Universitat de València / CIDE-CSIC.</p>
+<p class="pb-l"><a href="https://dialnet.unirioja.es/servlet/tesis?codigo=383420">Thesis</a></p>
+</div></div>
+<div class="pb"><span class="pb-y">2016</span><div class="pb-b">
+<p class="pb-t">Fire ecology of northern Andean grasslands: Estimating recent fire history and its impact on páramo plants</p>
+<p class="pb-a"><strong>Zomer, M.A.</strong> MPhil thesis, University of Plymouth.</p>
+<p class="pb-l"><a href="https://researchportal.plymouth.ac.uk/p/en/studenttheses/fire-ecology-of-northern-andean-grasslands-estimating-recent-fire">Thesis</a></p>
+</div></div>
+</section>
+
+</div>
+```

@@ -1,0 +1,9 @@
+# local only: backups and saved drafts (in-prep titles, CIDE sidebar)
+_backup_*/
+_saved/
+.quarto/
+.DS_Store
+.Rhistory
+
+/.quarto/
+**/*.quarto_ipynb

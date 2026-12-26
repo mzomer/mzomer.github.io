@@ -1,0 +1,311 @@
+---
+toc: false
+page-layout: full
+---
+
+<div class="gallery-outer">
+
+<p class="rs-page-h page-h g-title" role="heading" aria-level="1">Gallery</p>
+
+<p class="g-sub">A selection of photos I’ve taken over the years.</p>
+
+<p class="g-places"><button type="button" data-go="mediterranean">Mediterranean</button> · <button type="button" data-go="pyrenees">Pyrenees</button> · <button type="button" data-go="ecuador">Andean páramo</button> · <button type="button" data-go="tibet">Tibetan Plateau</button> · <button type="button" data-go="nepal">Nepal Himalayas</button> · <button type="button" data-go="altai">Altai</button> · <button type="button" data-go="pacific">Western Pacific</button></p>
+
+<div class="g-grid">
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/crocus_grasshopper_pro.jpg" alt="Crocus flower with a grasshopper on burned ground">
+<div class="g-cap">Crocus flowering after fire, with melanic grasshopper, Spain, 2021</div>
+</div>
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/pinecone_burn_pro2.jpg" alt="Pine cone opened by fire on burned ground">
+<div class="g-cap">Serotinous pine cone after fire, Spain, 2023</div>
+</div>
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/spain_gladiolus_burn.jpg" alt="Wild gladiolus flowering among burned pines">
+<div class="g-cap">Gladiolus flowering after fire, Spain, 2022</div>
+</div>
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/spain_resprout_closeup.jpg" alt="Shrubs resprouting beside a charred stump">
+<div class="g-cap">Shrub resprouting after fire, Spain, 2021</div>
+</div>
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/med_woodland.jpg" alt="Mediterranean woodland below limestone cliffs">
+<div class="g-cap">Mediterranean woodland, Spain, 2019</div>
+</div>
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/med_peak.jpg" alt="Limestone ridge with shrubland in evening light">
+<div class="g-cap">Mediterranean shrubland, Spain, 2019</div>
+</div>
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/med_fire.jpg" alt="Prescribed burn in Mediterranean shrubland">
+<div class="g-cap">Prescribed burn, Spain, 2021</div>
+</div>
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/palm_resprout.jpg" alt="Dwarf fan palm resprouting from charred trunks after fire">
+<div class="g-cap">Dwarf fan palm resprouting after fire, Spain, 2021</div>
+</div>
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/coast_cove.jpg" alt="Turquoise cove below pine-covered limestone cliffs">
+<div class="g-cap">Ibiza, Spain, 2018</div>
+</div>
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/sardinia_spurge.jpg" alt="Tree spurge and giant fennel shrubland above a cove, with sea cliffs and a sea stack behind">
+<div class="g-cap">Sardinia, Italy, 2024</div>
+</div>
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/las_negras.jpg" alt="A dark volcanic hill above a curved bay in evening light">
+<div class="g-cap">Cabo de Gata, Spain, 2019</div>
+</div>
+
+<div class="g-item" data-place="mediterranean">
+<img src="images/gallery/coast_gorge.jpg" alt="A narrow limestone gorge opening onto a small beach and the sea in evening light">
+<div class="g-cap">Alicante, Spain, 2018</div>
+</div>
+
+<div class="g-item" data-place="pyrenees">
+<img src="images/gallery/pyr_crocus.jpg" alt="Autumn crocuses in a mountain meadow, with a stream below">
+<div class="g-cap">Pyrenees, Spain, 2020</div>
+</div>
+
+<div class="g-item" data-place="pyrenees">
+<img src="images/gallery/pyr_reflection.jpg" alt="A pointed peak reflected in a still mountain river at dawn">
+<div class="g-cap">Pyrenees, Spain, 2020</div>
+</div>
+
+<div class="g-item" data-place="pyrenees">
+<img src="images/gallery/pyr_mist.jpg" alt="Cloud settling over a mountain lake, with a path leading to it">
+<div class="g-cap">Pyrenees, Spain, 2023</div>
+</div>
+
+<div class="g-item" data-place="pyrenees">
+<img src="images/gallery/pyr_summit.jpg" alt="A hiker in red on a granite summit looking over ranges of peaks">
+<div class="g-cap">Pyrenees, Spain, 2020</div>
+</div>
+
+<div class="g-item" data-place="ecuador">
+<img src="images/gallery/P1016523.jpeg" alt="El Ángel, Ecuador">
+<div class="g-cap">El Ángel, Ecuador, 2015</div>
+</div>
+
+<div class="g-item" data-place="ecuador">
+<img src="images/gallery/P3280249.jpeg" alt="E. pycnophylla">
+<div class="g-cap"><em>Espeletia pycnophylla</em>, El Ángel, Ecuador, 2015</div>
+</div>
+
+<div class="g-item" data-place="ecuador">
+<img src="images/gallery/P1016533.jpeg" alt="El Ángel, Ecuador">
+<div class="g-cap">El Ángel, Ecuador, 2015</div>
+</div>
+
+<div class="g-item" data-place="ecuador">
+<img src="images/gallery/paramo_mist.jpg" alt="E. uribei in fog">
+<div class="g-cap"><em>Espeletia uribei</em>, Chingaza, Colombia, 2015</div>
+</div>
+
+<div class="g-item" data-place="tibet">
+<img src="images/gallery/IMG_2187.jpeg" alt="Tibet">
+<div class="g-cap">Tibet, 2009</div>
+</div>
+
+<div class="g-item" data-place="tibet">
+<img src="images/gallery/tibet_moon.jpg" alt="Moon over evening clouds and peaks, Tibet">
+<div class="g-cap">Tibet, 2009</div>
+</div>
+
+<div class="g-item" data-place="tibet">
+<img src="images/gallery/IMG_2027.jpeg" alt="Tibet">
+<div class="g-cap">Tibet, 2009</div>
+</div>
+
+<div class="g-item" data-place="tibet">
+<img src="images/gallery/IMG_2032.jpeg" alt="Mt Kailash, Tibet">
+<div class="g-cap">Mt Kailash, Tibet, 2009</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/dolpo_poppy.jpg" alt="Himalayan blue poppy, Dolpo, Nepal">
+<div class="g-cap">Himalayan blue poppy, Dolpo, Nepal, 2011</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/P8100198.jpg" alt="Dolpo, Nepal">
+<div class="g-cap">Dolpo, Nepal, 2011</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/P8120257.jpg" alt="Dolpo, Nepal">
+<div class="g-cap">Dolpo, Nepal, 2011</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/P8130307-2.jpg" alt="Dolpo, Nepal">
+<div class="g-cap">Dolpo, Nepal, 2011</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/IMG_0284.jpg" alt="Annapurna, Nepal">
+<div class="g-cap">Annapurna, Nepal, 2008</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/IMG_0487.jpg" alt="Annapurna, Nepal">
+<div class="g-cap">Annapurna, Nepal, 2008</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/IMG_0612.jpg" alt="Annapurna, Nepal">
+<div class="g-cap">Annapurna, Nepal, 2008</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/annapurna_trekker.jpg" alt="Trekker resting on a rock below a snowy range, Annapurna, Nepal">
+<div class="g-cap">Annapurna, Nepal, 2008</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/manaslu_alpenglow.jpg" alt="Last light on a snowy peak, Manaslu, Nepal">
+<div class="g-cap">Manaslu, Nepal, 2016</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/img_2_1777758415320.jpg" alt="Manaslu, Nepal">
+<div class="g-cap">Manaslu, Nepal, 2016</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/img_3_1777758466532.jpg" alt="Manaslu, Nepal">
+<div class="g-cap">Manaslu, Nepal, 2016</div>
+</div>
+
+<div class="g-item" data-place="nepal">
+<img src="images/gallery/img_4_1777758492221.jpg" alt="Manaslu, Nepal">
+<div class="g-cap">Manaslu, Nepal, 2016</div>
+</div>
+
+<div class="g-item" data-place="altai">
+<img src="images/gallery/P1013424.jpeg" alt="Altai, Siberia">
+<div class="g-cap">Altai, Siberia, 2015</div>
+</div>
+
+<div class="g-item" data-place="altai">
+<img src="images/gallery/P1013559-2.jpeg" alt="Altai, Siberia">
+<div class="g-cap">Altai, Siberia, 2015</div>
+</div>
+
+<div class="g-item" data-place="altai">
+<img src="images/gallery/P1013816.jpeg" alt="Altai, Siberia">
+<div class="g-cap">Altai, Siberia, 2015</div>
+</div>
+
+<div class="g-item" data-place="altai">
+<img src="images/gallery/P1013937-2.jpeg" alt="Mt Belukha, Altai">
+<div class="g-cap">Mt Belukha, Altai, Siberia, 2015</div>
+</div>
+
+<div class="g-item" data-place="pacific">
+<img src="images/gallery/raja_wayag.jpg" alt="View over the islands of Wayag, Raja Ampat">
+<div class="g-cap">Raja Ampat, Indonesia, 2014</div>
+</div>
+
+<div class="g-item" data-place="pacific">
+<img src="images/gallery/raja_reef.jpg" alt="Coral reef slope with fish, Raja Ampat">
+<div class="g-cap">Raja Ampat, Indonesia, 2014</div>
+</div>
+
+<div class="g-item" data-place="pacific">
+<img src="images/gallery/raja_clown.jpg" alt="Clownfish in an anemone, Raja Ampat">
+<div class="g-cap">Raja Ampat, Indonesia, 2014</div>
+</div>
+
+<div class="g-item" data-place="pacific">
+<img src="images/gallery/raja_bluecrinoid.jpg" alt="Feather star, Raja Ampat">
+<div class="g-cap">Raja Ampat, Indonesia, 2014</div>
+</div>
+
+<div class="g-item" data-place="pacific">
+<img src="images/gallery/palau_island.jpg" alt="Rock island, Palau">
+<div class="g-cap">Palau, 2007</div>
+</div>
+
+<div class="g-item" data-place="pacific">
+<img src="images/gallery/palau_dolphins.jpg" alt="Dolphins, Palau">
+<div class="g-cap">Palau, 2007</div>
+</div>
+
+<div class="g-item" data-place="pacific">
+<img src="images/gallery/palau_coral.jpg" alt="Soft coral, Palau">
+<div class="g-cap">Palau, 2007</div>
+</div>
+
+<div class="g-item" data-place="pacific">
+<img src="images/gallery/palau_jellyfish.jpg" alt="Golden jellyfish, Jellyfish Lake, Palau">
+<div class="g-cap">Palau, 2007</div>
+</div>
+
+</div>
+</div>
+
+```{=html}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var bar = document.querySelector('.g-places');
+  var header = document.getElementById('quarto-header');
+  var btns = bar.querySelectorAll('button');
+  function headerShown() {
+    if (!header) return false;
+    var r = header.getBoundingClientRect();
+    return r.bottom > 1;
+  }
+  function placeBar() {
+    bar.style.top = (headerShown() ? header.getBoundingClientRect().bottom : 0) + 'px';
+  }
+  window.addEventListener('scroll', placeBar, { passive: true });
+  window.addEventListener('resize', placeBar);
+  placeBar();
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var target = document.querySelector('.g-item[data-place="' + b.dataset.go + '"]');
+      if (!target) return;
+      var y = target.getBoundingClientRect().top + window.scrollY;
+      var goingDown = y > window.scrollY;
+      // going down the menu slides away; going up it comes back
+      var hdr = goingDown ? 0 : (header ? header.offsetHeight : 0);
+      var top = y - hdr - bar.offsetHeight - 14;
+      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      // once the scroll (and the menu sliding in or out) has settled, nudge so the photos start just below the names
+      var fix = function () {
+        var want = bar.getBoundingClientRect().bottom + 14;
+        var diff = target.getBoundingClientRect().top - want;
+        if (Math.abs(diff) > 2) window.scrollBy({ top: diff, behavior: 'smooth' });
+      };
+      var done = false;
+      var settle = function () { if (done) return; done = true; window.removeEventListener('scrollend', settle); setTimeout(fix, 60); };
+      window.addEventListener('scrollend', settle);
+      setTimeout(settle, 900);
+      btns.forEach(function (x) { x.classList.toggle('is-active', x === b); });
+    });
+  });
+  // highlight the place currently on screen
+  var places = Array.prototype.map.call(btns, function (b) { return b.dataset.go; });
+  window.addEventListener('scroll', function () {
+    var line = bar.getBoundingClientRect().bottom + 40, cur = null;
+    places.forEach(function (p) {
+      var el = document.querySelector('.g-item[data-place="' + p + '"]');
+      if (el && el.getBoundingClientRect().top <= line) cur = p;
+    });
+    btns.forEach(function (x) { x.classList.toggle('is-active', x.dataset.go === cur); });
+  }, { passive: true });
+});
+</script>
+```

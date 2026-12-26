@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="550" viewBox="0 0 800 550">
+  <rect width="800" height="550" fill="#edf2f7"/>
+  <rect x="340" y="210" width="120" height="90" rx="4" fill="#a0aec0"/>
+  <circle cx="360" cy="230" r="14" fill="#718096"/>
+  <polygon points="340,300 400,240 460,300" fill="#718096"/>
+  <polygon points="400,270 460,210 520,270" fill="#a0aec0"/>
+  <text x="400" y="360" text-anchor="middle" font-size="18" font-family="-apple-system, sans-serif" fill="#718096">Add photo here</text>
+</svg>

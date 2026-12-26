@@ -1,0 +1,50 @@
+---
+toc: false
+page-layout: full
+---
+
+```{=html}
+<div class="research-wrap">
+
+<p class="rs-page-h" role="heading" aria-level="1">Research</p>
+
+<section class="rs" id="evolution">
+<div class="rs-text">
+<h2 class="rs-t">Adaptive capacity and evolution</h2>
+<p class="rs-body">I study how plants adapt to disturbance and climate change. I have combined ecophysiological experiments and field studies in Mediterranean shrublands to investigate how post-fire regeneration mechanisms respond to climate stress, and whether intraspecific variation confers resilience. My work has focused on resprouting, seed dormancy, and plant hydraulics. As a collaborator on the ERC-funded <a class="bio-link" href="https://cordis.europa.eu/project/id/101264789">FireShifts</a> project, I investigate the evolution of fire-adaptive traits to reconstruct past shifts in fire regimes across Mediterranean ecosystems worldwide.</p>
+</div>
+<figure class="rs-fig rs-traits"><div class="rs-tgrid">
+<img src="images/research/resprout.jpg" alt="A shrub resprouting from its base after fire">
+<img src="images/research/fire_traits/cistus_flowering.jpg" alt="White Cistus flowers">
+</div><figcaption>A resprouter and an obligate seeder (<em>Cistus</em>)</figcaption></figure>
+</section>
+
+<section class="rs" id="impacts">
+<div class="rs-text">
+<h2 class="rs-t">Climate impacts and resilience</h2>
+<p class="rs-body">I build stochastic models to study how climate variability, extremes, and disturbance shape ecological dynamics over centuries. Using Joshua trees of the Mojave Desert as an exemplar of long-lived species with sporadic recruitment, I explore ecological legacies, extinction debt, and population resilience. I also examine how sensitive long-term trajectories are to uncertain demographic and climate drivers.</p>
+</div>
+<figure class="rs-fig rs-wide"><img src="images/research/joshua/adult_tree.jpg" alt="An adult Joshua tree in the Mojave Desert"><figcaption>Joshua tree, Mojave Desert</figcaption></figure>
+</section>
+
+<section class="rs" id="adaptation">
+<div class="rs-text">
+<h2 class="rs-t">Climate adaptation and decision-making</h2>
+<p class="rs-body">I am interested in how adaptation decisions can be made under deep uncertainty. I work with the US National Park Service to co-design scenario-based approaches, using downscaled CMIP6 projections to develop storylines linking future climate, fire, and management. These allow us to compare the effectiveness of interventions across plausible futures.</p>
+</div>
+<figure class="rs-fig rs-plot"><a href="images/research/climate_futures_density.png"><img src="images/research/climate_futures_density.png" alt="Distributions of annual precipitation under a warm-wet and a hot-dry climate future"></a><figcaption>Contrasting climate futures, 2035–2065</figcaption></figure>
+</section>
+
+<section class="rs" id="access">
+<div class="rs-text">
+<h2 class="rs-t">Methods for data-limited systems</h2>
+<p class="rs-body">I co-developed <a class="bio-link" href="https://www.joshsim.org/"><em>Josh</em></a>, an open-source vegetation modelling platform for underrepresented drylands, with a domain-specific language that makes modelling accessible across disciplines. In the Mojave Desert, where satellite burn severity indices perform poorly, I am calibrating these indices against species-level mortality from high-resolution aerial imagery. In the Ecuadorian Andes, where persistent cloud cover obscures satellite imagery, I developed a biological proxy for reconstructing fire histories using giant rosette plants (<em>Espeletia</em>).</p>
+</div>
+<figure class="rs-fig rs-traits"><div class="rs-tgrid">
+<img src="images/research/aerial_before.jpg" alt="Aerial image of a Joshua tree plot before fire">
+<img src="images/research/aerial_after.jpg" alt="Aerial image of the same plot after fire">
+</div><figcaption>Aerial imagery of a plot before and after fire</figcaption></figure>
+</section>
+
+</div>
+```
