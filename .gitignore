@@ -7,3 +7,5 @@ _saved/
 
 /.quarto/
 **/*.quarto_ipynb
+_originals/
+_photo_edits/
