@@ -36,7 +36,7 @@ page-layout: full
 
 <p class="about-secondary">I study <strong>plant adaptive capacity</strong> under climate change and the role of <strong>wildfire in the evolution of biodiversity</strong>. I build <strong>stochastic demographic models</strong> to explore how climate variability, extremes, and disturbance shape long-term ecological dynamics. I collaborate with the US National Park Service on scenario planning for <strong>climate adaptation</strong> under deep uncertainty.</p>
 
-<p class="about-secondary">I also develop <strong>methods for data-limited systems</strong> and practise open science and co-design, with the aim of making science more inclusive and equitable. I have a background in international relations and development, and have lived in the US, Kenya, Sri Lanka, the UK, and Spain, all of which have shaped my perspective.</p>
+<p class="about-secondary">I also develop <strong>methods for data-limited systems</strong> and practise open science and co-design, with the aim of making science more inclusive and equitable. I have a background in international relations and development, and have lived in the US, Kenya, Sri Lanka, the UK, and Spain.</p>
 
 ```{=html}
 <p class="explore-link"><a href="research.html">Explore my research <span aria-hidden="true">→</span></a></p>
